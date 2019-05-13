@@ -1,7 +1,5 @@
 Welcome to the HoldUp wiki!
 
-Welcome to the HoldUp wiki!
-
 # Datasets
 * [GAP-Coreference](https://github.com/google-research-datasets/gap-coreference) - gender-balanced dataset containing 8,908 coreference-labeled pairs of (ambiguous pronoun, antecedent name)
 * [Hate Speech and Offensive Language](https://github.com/t-davidson/hate-speech-and-offensive-language) - 24k tweets labeled as hate speech, offensive language, or neither. (see the data folder)
