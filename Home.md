@@ -12,4 +12,4 @@ Welcome to the HoldUp wiki!
 * [Text Classification: The First Step Toward NLP Mastery](https://medium.com/data-from-the-trenches/text-classification-the-first-step-toward-nlp-mastery-f5f95d525d73) - The baseline for setting up input text for processing. Discusses pre-processing and vectorization (vectorization allows us to use input with deep learning algorithms)
 * [Text Classification with State of the Art NLP Library — Flair](https://towardsdatascience.com/text-classification-with-state-of-the-art-nlp-library-flair-b541d7add21f) - Talks about using some libraries to implement some classification for words.
 * [Essential text correction process for NLP tasks](https://towardsdatascience.com/essential-text-correction-process-for-nlp-tasks-f731a025fcc3) - Process for fixing spelling errors in words, can be useful for improving the NLP processing in further steps.
-
+* [Text Classification: The First Step Toward NLP Mastery](https://medium.com/data-from-the-trenches/text-classification-the-first-step-toward-nlp-mastery-f5f95d525d73) - Basics for natural language processing classification processes
